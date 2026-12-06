@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T10:51:55.080916+00:00",
+  "last_updated": "2026-12-06T18:57:48.301300+00:00",
   "leaderboard": [
     {
       "entrant_full_name": "Dale Johnson",
@@ -8,27 +8,27 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
-      "total_score": -41,
+      "total_score": -45,
       "status": "LIVE",
       "side_pool": false,
       "rank": 1
@@ -40,27 +40,27 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
-      "total_score": -41,
+      "total_score": -45,
       "status": "LIVE",
       "side_pool": false,
       "rank": 2
@@ -72,27 +72,27 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
-      "total_score": -41,
+      "total_score": -45,
       "status": "LIVE",
       "side_pool": true,
       "rank": 3
@@ -104,158 +104,30 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
-      "total_score": -41,
+      "total_score": -45,
       "status": "LIVE",
       "side_pool": false,
       "rank": 4
-    },
-    {
-      "entrant_full_name": "Steve Sawtell",
-      "label": "Todd S",
-      "pairing_id": "Todd S-1",
-      "golfers": [
-        {
-          "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
-          "status": "LIVE"
-        },
-        {
-          "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
-          "status": "LIVE"
-        },
-        {
-          "name": "Sam Burns",
-          "score": -14,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -41,
-      "status": "LIVE",
-      "side_pool": false,
-      "rank": 5
-    },
-    {
-      "entrant_full_name": "John Jerome",
-      "label": "Kristina K",
-      "pairing_id": "Kristina K-3",
-      "golfers": [
-        {
-          "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
-          "status": "LIVE"
-        },
-        {
-          "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
-          "status": "LIVE"
-        },
-        {
-          "name": "Sam Burns",
-          "score": -14,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -40,
-      "status": "LIVE",
-      "side_pool": false,
-      "rank": 6
-    },
-    {
-      "entrant_full_name": "Michael Eckloff",
-      "label": "Nick L",
-      "pairing_id": "Nick L-2",
-      "golfers": [
-        {
-          "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
-          "status": "LIVE"
-        },
-        {
-          "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
-          "status": "LIVE"
-        },
-        {
-          "name": "Sam Burns",
-          "score": -14,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -40,
-      "status": "LIVE",
-      "side_pool": true,
-      "rank": 7
-    },
-    {
-      "entrant_full_name": "Scott Henderson",
-      "label": "Shawn K",
-      "pairing_id": "Shawn K-2",
-      "golfers": [
-        {
-          "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        },
-        {
-          "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
-          "status": "LIVE"
-        },
-        {
-          "name": "Sam Burns",
-          "score": -14,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -40,
-      "status": "LIVE",
-      "side_pool": false,
-      "rank": 8
     },
     {
       "entrant_full_name": "Scott Henderson",
@@ -264,30 +136,62 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
-      "total_score": -40,
+      "total_score": -45,
       "status": "LIVE",
       "side_pool": false,
-      "rank": 9
+      "rank": 5
+    },
+    {
+      "entrant_full_name": "Steve Sawtell",
+      "label": "Todd S",
+      "pairing_id": "Todd S-1",
+      "golfers": [
+        {
+          "name": "Scottie Scheffler",
+          "score": -17,
+          "thru": 6,
+          "today": -3,
+          "status": "LIVE"
+        },
+        {
+          "name": "Xander Schauffele",
+          "score": -14,
+          "thru": 8,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Sam Burns",
+          "score": -14,
+          "thru": 6,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -45,
+      "status": "LIVE",
+      "side_pool": false,
+      "rank": 6
     },
     {
       "entrant_full_name": "Becky Cheeks",
@@ -296,30 +200,30 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
-      "total_score": -38,
+      "total_score": -42,
       "status": "LIVE",
       "side_pool": false,
-      "rank": 10
+      "rank": 7
     },
     {
       "entrant_full_name": "Bilal Ashraf",
@@ -328,30 +232,30 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
-      "total_score": -38,
+      "total_score": -42,
       "status": "LIVE",
       "side_pool": true,
-      "rank": 11
+      "rank": 8
     },
     {
       "entrant_full_name": "Donovan Jacob",
@@ -360,27 +264,123 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
-      "total_score": -38,
+      "total_score": -42,
+      "status": "LIVE",
+      "side_pool": false,
+      "rank": 9
+    },
+    {
+      "entrant_full_name": "John Jerome",
+      "label": "Kristina K",
+      "pairing_id": "Kristina K-3",
+      "golfers": [
+        {
+          "name": "Matt Fitzpatrick",
+          "score": -14,
+          "thru": 7,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Xander Schauffele",
+          "score": -14,
+          "thru": 8,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Sam Burns",
+          "score": -14,
+          "thru": 6,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -42,
+      "status": "LIVE",
+      "side_pool": false,
+      "rank": 10
+    },
+    {
+      "entrant_full_name": "Michael Eckloff",
+      "label": "Nick L",
+      "pairing_id": "Nick L-2",
+      "golfers": [
+        {
+          "name": "Matt Fitzpatrick",
+          "score": -14,
+          "thru": 7,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Xander Schauffele",
+          "score": -14,
+          "thru": 8,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Sam Burns",
+          "score": -14,
+          "thru": 6,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -42,
+      "status": "LIVE",
+      "side_pool": true,
+      "rank": 11
+    },
+    {
+      "entrant_full_name": "Scott Henderson",
+      "label": "Shawn K",
+      "pairing_id": "Shawn K-2",
+      "golfers": [
+        {
+          "name": "Cameron Young",
+          "score": -14,
+          "thru": 7,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Xander Schauffele",
+          "score": -14,
+          "thru": 8,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Sam Burns",
+          "score": -14,
+          "thru": 6,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -42,
       "status": "LIVE",
       "side_pool": false,
       "rank": 12
@@ -392,27 +392,27 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
-      "total_score": -38,
+      "total_score": -42,
       "status": "LIVE",
       "side_pool": false,
       "rank": 13
@@ -424,62 +424,30 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Ryan Gerard",
           "score": -7,
-          "thru": 18,
-          "today": -4,
+          "thru": 10,
+          "today": 0,
           "status": "LIVE"
         }
       ],
-      "total_score": -34,
+      "total_score": -38,
       "status": "LIVE",
       "side_pool": false,
       "rank": 14
-    },
-    {
-      "entrant_full_name": "Amy Foley",
-      "label": "Amy F",
-      "pairing_id": "Amy F-2",
-      "golfers": [
-        {
-          "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        },
-        {
-          "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
-          "status": "LIVE"
-        },
-        {
-          "name": "Hideki Matsuyama",
-          "score": -5,
-          "thru": 18,
-          "today": 1,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -31,
-      "status": "LIVE",
-      "side_pool": false,
-      "rank": 15
     },
     {
       "entrant_full_name": "Max Hensley",
@@ -488,30 +456,30 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         }
       ],
-      "total_score": -31,
+      "total_score": -36,
       "status": "LIVE",
       "side_pool": false,
-      "rank": 16
+      "rank": 15
     },
     {
       "entrant_full_name": "Michael Eckloff",
@@ -520,30 +488,30 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         }
       ],
-      "total_score": -31,
+      "total_score": -36,
       "status": "LIVE",
       "side_pool": false,
-      "rank": 17
+      "rank": 16
     },
     {
       "entrant_full_name": "Teddy Minner",
@@ -552,158 +520,62 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
-      "total_score": -30,
+      "total_score": -36,
+      "status": "LIVE",
+      "side_pool": false,
+      "rank": 17
+    },
+    {
+      "entrant_full_name": "Amy Foley",
+      "label": "Amy F",
+      "pairing_id": "Amy F-2",
+      "golfers": [
+        {
+          "name": "Cameron Young",
+          "score": -14,
+          "thru": 7,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Xander Schauffele",
+          "score": -14,
+          "thru": 8,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Hideki Matsuyama",
+          "score": -5,
+          "thru": 11,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -33,
       "status": "LIVE",
       "side_pool": false,
       "rank": 18
-    },
-    {
-      "entrant_full_name": "Donovan Jacob",
-      "label": "Eric C",
-      "pairing_id": "Eric C-1",
-      "golfers": [
-        {
-          "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
-          "status": "LIVE"
-        },
-        {
-          "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
-          "status": "LIVE"
-        },
-        {
-          "name": "Sam Burns",
-          "score": -14,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -28,
-      "status": "LIVE",
-      "side_pool": false,
-      "rank": 19
-    },
-    {
-      "entrant_full_name": "Broc Mushet",
-      "label": "Broc M",
-      "pairing_id": "Broc M-4",
-      "golfers": [
-        {
-          "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        },
-        {
-          "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
-          "status": "LIVE"
-        },
-        {
-          "name": "Sam Burns",
-          "score": -14,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -27,
-      "status": "LIVE",
-      "side_pool": false,
-      "rank": 20
-    },
-    {
-      "entrant_full_name": "Nick Lopez",
-      "label": "Scott C",
-      "pairing_id": "Scott C-2",
-      "golfers": [
-        {
-          "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        },
-        {
-          "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
-          "status": "LIVE"
-        },
-        {
-          "name": "Sam Burns",
-          "score": -14,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -27,
-      "status": "LIVE",
-      "side_pool": true,
-      "rank": 21
-    },
-    {
-      "entrant_full_name": "Sean Hogan",
-      "label": "Steve S",
-      "pairing_id": "Steve S-2",
-      "golfers": [
-        {
-          "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
-          "status": "LIVE"
-        },
-        {
-          "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
-          "status": "LIVE"
-        },
-        {
-          "name": "Sam Burns",
-          "score": -14,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -27,
-      "status": "LIVE",
-      "side_pool": false,
-      "rank": 22
     },
     {
       "entrant_full_name": "Devin Schad",
@@ -712,27 +584,155 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
-      "total_score": -26,
+      "total_score": -33,
+      "status": "LIVE",
+      "side_pool": false,
+      "rank": 19
+    },
+    {
+      "entrant_full_name": "Donovan Jacob",
+      "label": "Eric C",
+      "pairing_id": "Eric C-1",
+      "golfers": [
+        {
+          "name": "Scottie Scheffler",
+          "score": -17,
+          "thru": 6,
+          "today": -3,
+          "status": "LIVE"
+        },
+        {
+          "name": "Chris Gotterup",
+          "score": -2,
+          "thru": 15,
+          "today": -2,
+          "status": "LIVE"
+        },
+        {
+          "name": "Sam Burns",
+          "score": -14,
+          "thru": 6,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -33,
+      "status": "LIVE",
+      "side_pool": false,
+      "rank": 20
+    },
+    {
+      "entrant_full_name": "Broc Mushet",
+      "label": "Broc M",
+      "pairing_id": "Broc M-4",
+      "golfers": [
+        {
+          "name": "Cameron Young",
+          "score": -14,
+          "thru": 7,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Chris Gotterup",
+          "score": -2,
+          "thru": 15,
+          "today": -2,
+          "status": "LIVE"
+        },
+        {
+          "name": "Sam Burns",
+          "score": -14,
+          "thru": 6,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -30,
+      "status": "LIVE",
+      "side_pool": false,
+      "rank": 21
+    },
+    {
+      "entrant_full_name": "Nick Lopez",
+      "label": "Scott C",
+      "pairing_id": "Scott C-2",
+      "golfers": [
+        {
+          "name": "Cameron Young",
+          "score": -14,
+          "thru": 7,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Chris Gotterup",
+          "score": -2,
+          "thru": 15,
+          "today": -2,
+          "status": "LIVE"
+        },
+        {
+          "name": "Sam Burns",
+          "score": -14,
+          "thru": 6,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -30,
+      "status": "LIVE",
+      "side_pool": true,
+      "rank": 22
+    },
+    {
+      "entrant_full_name": "Sean Hogan",
+      "label": "Steve S",
+      "pairing_id": "Steve S-2",
+      "golfers": [
+        {
+          "name": "Matt Fitzpatrick",
+          "score": -14,
+          "thru": 7,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Chris Gotterup",
+          "score": -2,
+          "thru": 15,
+          "today": -2,
+          "status": "LIVE"
+        },
+        {
+          "name": "Sam Burns",
+          "score": -14,
+          "thru": 6,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -30,
       "status": "LIVE",
       "side_pool": false,
       "rank": 23
@@ -744,94 +744,30 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Robert MacIntyre",
-          "score": 3,
-          "thru": 18,
-          "today": 1,
+          "score": 2,
+          "thru": 15,
+          "today": -1,
           "status": "LIVE"
         }
       ],
-      "total_score": -24,
+      "total_score": -29,
       "status": "LIVE",
       "side_pool": false,
       "rank": 24
-    },
-    {
-      "entrant_full_name": "Max Hensley",
-      "label": "Michael E",
-      "pairing_id": "Michael E-2",
-      "golfers": [
-        {
-          "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        },
-        {
-          "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
-          "status": "LIVE"
-        },
-        {
-          "name": "Hideki Matsuyama",
-          "score": -5,
-          "thru": 18,
-          "today": 1,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -18,
-      "status": "LIVE",
-      "side_pool": false,
-      "rank": 25
-    },
-    {
-      "entrant_full_name": "Nick Lopez",
-      "label": "Scott H",
-      "pairing_id": "Scott H-2",
-      "golfers": [
-        {
-          "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
-          "status": "LIVE"
-        },
-        {
-          "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
-          "status": "LIVE"
-        },
-        {
-          "name": "Hideki Matsuyama",
-          "score": -5,
-          "thru": 18,
-          "today": 1,
-          "status": "LIVE"
-        }
-      ],
-      "total_score": -18,
-      "status": "LIVE",
-      "side_pool": false,
-      "rank": 26
     },
     {
       "entrant_full_name": "Erik Hetzel",
@@ -840,27 +776,91 @@
       "golfers": [
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         }
       ],
-      "total_score": -17,
+      "total_score": -21,
+      "status": "LIVE",
+      "side_pool": false,
+      "rank": 25
+    },
+    {
+      "entrant_full_name": "Max Hensley",
+      "label": "Michael E",
+      "pairing_id": "Michael E-2",
+      "golfers": [
+        {
+          "name": "Cameron Young",
+          "score": -14,
+          "thru": 7,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Chris Gotterup",
+          "score": -2,
+          "thru": 15,
+          "today": -2,
+          "status": "LIVE"
+        },
+        {
+          "name": "Hideki Matsuyama",
+          "score": -5,
+          "thru": 11,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -21,
+      "status": "LIVE",
+      "side_pool": false,
+      "rank": 26
+    },
+    {
+      "entrant_full_name": "Nick Lopez",
+      "label": "Scott H",
+      "pairing_id": "Scott H-2",
+      "golfers": [
+        {
+          "name": "Cameron Young",
+          "score": -14,
+          "thru": 7,
+          "today": -1,
+          "status": "LIVE"
+        },
+        {
+          "name": "Chris Gotterup",
+          "score": -2,
+          "thru": 15,
+          "today": -2,
+          "status": "LIVE"
+        },
+        {
+          "name": "Hideki Matsuyama",
+          "score": -5,
+          "thru": 11,
+          "today": 0,
+          "status": "LIVE"
+        }
+      ],
+      "total_score": -21,
       "status": "LIVE",
       "side_pool": false,
       "rank": 27
@@ -872,9 +872,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -910,9 +910,9 @@
         },
         {
           "name": "Akshay Bhatia",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": 2,
+          "thru": 13,
+          "today": 2,
           "status": "LIVE"
         }
       ],
@@ -928,16 +928,16 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -958,9 +958,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -986,9 +986,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -999,8 +999,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1021,9 +1021,9 @@
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1044,9 +1044,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1057,8 +1057,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1074,9 +1074,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1087,8 +1087,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1130,9 +1130,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1143,8 +1143,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1160,9 +1160,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1173,8 +1173,8 @@
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1190,16 +1190,16 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
@@ -1225,9 +1225,9 @@
         },
         {
           "name": "Akshay Bhatia",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": 2,
+          "thru": 13,
+          "today": 2,
           "status": "LIVE"
         },
         {
@@ -1274,9 +1274,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1307,9 +1307,9 @@
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1341,8 +1341,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1358,9 +1358,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1371,8 +1371,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1388,9 +1388,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1401,8 +1401,8 @@
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1418,16 +1418,16 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1448,9 +1448,9 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1461,8 +1461,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1478,16 +1478,16 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1508,9 +1508,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1520,9 +1520,9 @@
         },
         {
           "name": "Robert MacIntyre",
-          "score": 3,
-          "thru": 18,
-          "today": 1,
+          "score": 2,
+          "thru": 15,
+          "today": -1,
           "status": "LIVE"
         }
       ],
@@ -1538,16 +1538,16 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1568,9 +1568,9 @@
       "golfers": [
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1581,8 +1581,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1598,9 +1598,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1636,9 +1636,9 @@
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
@@ -1659,16 +1659,16 @@
         },
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         }
       ],
@@ -1684,9 +1684,9 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1697,8 +1697,8 @@
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1714,16 +1714,16 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1744,9 +1744,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1772,9 +1772,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1785,8 +1785,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1802,9 +1802,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1815,8 +1815,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1832,16 +1832,16 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1862,9 +1862,9 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1874,9 +1874,9 @@
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
@@ -1892,9 +1892,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1904,9 +1904,9 @@
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
@@ -1922,9 +1922,9 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -1950,9 +1950,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1963,8 +1963,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -1980,9 +1980,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -1993,8 +1993,8 @@
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2010,16 +2010,16 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2040,9 +2040,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2053,8 +2053,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2080,9 +2080,9 @@
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         }
       ],
@@ -2103,16 +2103,16 @@
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2128,9 +2128,9 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2141,8 +2141,8 @@
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2163,16 +2163,16 @@
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2188,9 +2188,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2221,9 +2221,9 @@
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2270,9 +2270,9 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2298,9 +2298,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -2311,8 +2311,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2328,9 +2328,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2341,8 +2341,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2364,8 +2364,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         },
         {
@@ -2386,9 +2386,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -2414,9 +2414,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -2427,8 +2427,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2444,16 +2444,16 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2474,9 +2474,9 @@
       "golfers": [
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
@@ -2502,9 +2502,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2515,8 +2515,8 @@
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2532,9 +2532,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -2544,9 +2544,9 @@
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
@@ -2588,9 +2588,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -2601,8 +2601,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2618,16 +2618,16 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2658,9 +2658,9 @@
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
@@ -2676,9 +2676,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2689,8 +2689,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2706,16 +2706,16 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
@@ -2747,8 +2747,8 @@
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2764,9 +2764,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -2777,8 +2777,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2799,16 +2799,16 @@
         },
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         }
       ],
@@ -2824,9 +2824,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2852,9 +2852,9 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -2880,9 +2880,9 @@
       "golfers": [
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
@@ -2893,8 +2893,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -2910,9 +2910,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -2922,9 +2922,9 @@
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         }
       ],
@@ -2940,9 +2940,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -2952,9 +2952,9 @@
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         }
       ],
@@ -2970,9 +2970,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -2982,9 +2982,9 @@
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
@@ -3000,9 +3000,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3065,8 +3065,8 @@
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3082,9 +3082,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3094,9 +3094,9 @@
         },
         {
           "name": "Akshay Bhatia",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": 2,
+          "thru": 13,
+          "today": 2,
           "status": "LIVE"
         }
       ],
@@ -3112,16 +3112,16 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3142,9 +3142,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -3170,16 +3170,16 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3211,8 +3211,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3238,9 +3238,9 @@
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         }
       ],
@@ -3261,16 +3261,16 @@
         },
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3286,9 +3286,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -3299,8 +3299,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3327,8 +3327,8 @@
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3344,16 +3344,16 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3374,9 +3374,9 @@
       "golfers": [
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
@@ -3402,16 +3402,16 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3463,16 +3463,16 @@
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3488,9 +3488,9 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3516,9 +3516,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -3528,9 +3528,9 @@
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
@@ -3546,9 +3546,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3605,16 +3605,16 @@
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3635,9 +3635,9 @@
         },
         {
           "name": "Chris Gotterup",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": -2,
+          "thru": 15,
+          "today": -2,
           "status": "LIVE"
         },
         {
@@ -3658,9 +3658,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -3671,8 +3671,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3699,8 +3699,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3716,16 +3716,16 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3756,9 +3756,9 @@
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
@@ -3774,9 +3774,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3787,8 +3787,8 @@
         {
           "name": "Sam Burns",
           "score": -14,
-          "thru": 18,
-          "today": -8,
+          "thru": 6,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3830,9 +3830,9 @@
       "golfers": [
         {
           "name": "Cameron Young",
-          "score": -13,
-          "thru": 18,
-          "today": -8,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3843,8 +3843,8 @@
         {
           "name": "Hideki Matsuyama",
           "score": -5,
-          "thru": 18,
-          "today": 1,
+          "thru": 11,
+          "today": 0,
           "status": "LIVE"
         }
       ],
@@ -3865,9 +3865,9 @@
         },
         {
           "name": "Robert MacIntyre",
-          "score": 3,
-          "thru": 18,
-          "today": 1,
+          "score": 2,
+          "thru": 15,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3888,9 +3888,9 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3900,9 +3900,9 @@
         },
         {
           "name": "Tom Kim",
-          "score": -4,
-          "thru": 18,
-          "today": -6,
+          "score": -5,
+          "thru": 12,
+          "today": -1,
           "status": "LIVE"
         }
       ],
@@ -3928,9 +3928,9 @@
         },
         {
           "name": "Akshay Bhatia",
-          "score": 0,
-          "thru": 18,
-          "today": 1,
+          "score": 2,
+          "thru": 13,
+          "today": 2,
           "status": "LIVE"
         }
       ],
@@ -3946,9 +3946,9 @@
       "golfers": [
         {
           "name": "Matt Fitzpatrick",
-          "score": -13,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 7,
+          "today": -1,
           "status": "LIVE"
         },
         {
@@ -3974,9 +3974,9 @@
       "golfers": [
         {
           "name": "Scottie Scheffler",
-          "score": -14,
-          "thru": 18,
-          "today": -4,
+          "score": -17,
+          "thru": 6,
+          "today": -3,
           "status": "LIVE"
         },
         {
@@ -3986,9 +3986,9 @@
         },
         {
           "name": "Si Woo Kim",
-          "score": -12,
-          "thru": 18,
-          "today": -6,
+          "score": -14,
+          "thru": 8,
+          "today": -2,
           "status": "LIVE"
         }
       ],
@@ -4009,9 +4009,9 @@
         },
         {
           "name": "Xander Schauffele",
-          "score": -13,
-          "thru": 18,
-          "today": -4,
+          "score": -14,
+          "thru": 8,
+          "today": -1,
           "status": "LIVE"
         },
         {
